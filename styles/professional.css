@@ -1,0 +1,267 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #faf3e9;
+    color: #302629;
+    font-family: "DM Sans", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 400;
+    color: #701e36;
+}
+
+a {
+    color: #701e36;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Navigation */
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #edc5d1;
+    border-bottom: 1px solid #b78393;
+}
+
+.logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 23px;
+}
+
+.navlinks {
+    display: flex;
+    gap: 30px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Homepage */
+
+.hero {
+    background-color: #edc5d1;
+    text-align: center;
+    padding: 65px 20px 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #701e36;
+}
+
+.hero h1 {
+    font-size: clamp(75px, 14vw, 160px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    margin: 35px 0;
+}
+
+.tagline {
+    color: #701e36;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.button {
+    display: inline-block;
+    background-color: #701e36;
+    color: #ffffff;
+    padding: 13px 28px;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: background-color 0.2s;
+}
+
+.button:hover {
+    background-color: #481023;
+    text-decoration: none;
+}
+
+/* Decorative stars */
+
+.star {
+    position: absolute;
+    color: #701e36;
+    font-size: 65px;
+    pointer-events: none;
+}
+
+.star1 {
+    top: 25%;
+    left: 12%;
+}
+
+.star2 {
+    top: 55%;
+    right: 13%;
+}
+
+.star3 {
+    bottom: 8%;
+    left: 25%;
+    font-size: 35px;
+}
+
+/* About section */
+
+.about-section {
+    max-width: 1050px;
+    margin: 70px auto;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.photo-frame {
+    background-color: white;
+    padding: 15px;
+    box-shadow: 4px 7px 15px #00000020;
+    transform: rotate(-3deg);
+}
+
+.photo-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.photo-frame p {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #701e36;
+    margin-bottom: 5px;
+}
+
+.about-content h2 {
+    font-size: 45px;
+    line-height: 1.1;
+    margin: 15px 0 25px;
+}
+
+.text-link {
+    border-bottom: 1px solid #701e36;
+}
+
+/* Footer */
+
+footer {
+    background-color: #701e36;
+    color: #faf3e9;
+    padding: 25px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Smaller screens */
+
+@media (max-width: 650px) {
+    .navigation {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 25px auto;
+    }
+
+    .star {
+        font-size: 25px;
+    }
+
+    .star1 {
+        left: 3%;
+    }
+
+    .star2 {
+        right: 3%;
+    }
+}
+
+
+
+
+
+
+.resume {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 50px;
+    background-color: #ffffff;
+    border: 1px solid #e2d4ce;
+    box-shadow: 0 5px 25px #0000000a;
+}
+
+.resume-header {
+    text-align: center;
+    border-bottom: 2px solid #701e36;
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+}
+
+.resume-header h1 {
+    font-size: clamp(36px, 7vw, 65px);
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.resume-section {
+    border-bottom: 1px solid #e8dce0;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.resume-section h2 {
+    font-size: 27px;
+    margin: 0 0 15px;
+}
+
+.resume-section h3 {
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #302629;
+    margin-bottom: 5px;
+}
+
+.resume-section p {
+    margin: 5px 0;
+}
+
+.resume-section li {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 650px) {
+    .resume {
+        margin: 20px 12px;
+        padding: 25px;
+    }
+}
